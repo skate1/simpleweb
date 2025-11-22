@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alien Boy (ABOY)</title>
+
+<style>
+    body {
+        margin: 0;
+        background: #050505;
+        color: #e7e7e7;
+        font-family: Arial, sans-serif;
+        overflow-x: hidden;
+    }
+
+    /* UFO Animation */
+    #ufo {
+        position: fixed;
+        width: 180px;
+        top: -200px;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 9999;
+        opacity: 0;
+        transition: all 1s ease-out;
+    }
+
+    /* Banner */
+    header {
+        height: 400px;
+        background: url('https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1650&q=80')
+            center/cover no-repeat;
+        position: relative;
+        text-align: center;
+        padding-top: 120px;
+    }
+    header h1 {
+        font-size: 60px;
+        text-shadow: 0 0 25px #00f6ff;
+    }
+    header p {
+        font-size: 22px;
+        text-shadow: 0 0 10px #00ffff;
+    }
+
+    /* Logo */
+    .logo {
+        width: 180px;
+        height: 180px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 4px solid #00ffcc;
+        margin-top: -90px;
+        background: #000;
+        box-shadow: 0 0 20px #00ffcc;
+    }
+
+    .section {
+        padding: 50px 20px;
+        max-width: 900px;
+        margin: auto;
+    }
+
+    h2 {
+        color: #00ffcc;
+        font-size: 32px;
+    }
+
+    .contract-box {
+        background: #0d0d0d;
+        padding: 20px;
+        border-radius: 10px;
+        border: 1px solid #00ffcc;
+        font-size: 18px;
+        word-break: break-all;
+    }
+
+    /* Buttons */
+    .btns a {
+        text-decoration: none;
+        color: #000;
+        padding: 14px 24px;
+        background: #00ffcc;
+        display: inline-block;
+        margin: 10px 10px 0 0;
+        border-radius: 8px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+    .btns a:hover {
+        background: #00d6aa;
+    }
+
+    /* Roadmap */
+    .roadmap-step {
+        background: #101010;
+        padding: 20px;
+        margin-bottom: 20px;
+        border-radius: 10px;
+        border-left: 4px solid #00ffcc;
+    }
+
+    footer {
+        background: #000;
+        padding: 20px;
+        text-align: center;
+        color: #777;
+        margin-top: 50px;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- UFO INTRO -->
+<img id="ufo" src="https://pngimg.com/uploads/ufo/ufo_PNG33.png">
+
+<!-- Banner -->
+<header>
+    <h1>Alien Boy (ABOY)</h1>
+    <p>The Intergalactic Memecoin Preparing for Liftoff</p>
+</header>
+
+<!-- Logo -->
+<center>
+    <img class="logo" src="alienlogo.jpg">
+</center>
+
+<!-- Contract Section -->
+<div class="section">
+    <h2>🛸 Contract Address</h2>
+    <div class="contract-box">
+        AkZTxBvCch7FkiRHLptsx9Lps7aqkkqqYik2EFFmpump
+    </div>
+
+    <div class="btns">
+        <a href="https://x.com/Amusedmoney123" target="_blank">X (Twitter)</a>
+        <a href="https://t.me/+KdPQG9Tlsd40OWYx" target="_blank">Telegram</a>
+    </div>
+</div>
+
+<!-- Roadmap -->
+<div class="section">
+    <h2>🚀 Roadmap</h2>
+
+    <div class="roadmap-step">
+        <h3>Phase 1 — First Contact</h3>
+        <p>Launch, website deployment, early community building, and initial marketing.</p>
+    </div>
+
+    <div class="roadmap-step">
+        <h3>Phase 2 — Galactic Expansion</h3>
+        <p>Influencer campaigns, meme competitions, partnerships, DEX/CEX listings.</p>
+    </div>
+
+    <div class="roadmap-step">
+        <h3>Phase 3 — Interstellar Domination</h3>
+        <p>Major exchange listings, global outreach, utilities, and brand expansion.</p>
+    </div>
+</div>
+
+<footer>
+    © 2025 Alien Boy (ABOY) — All Rights Reserved
+</footer>
+
+<!-- UFO ANIMATION SCRIPT -->
+<script>
+window.onload = () => {
+    const ufo = document.getElementById("ufo");
+
+    // UFO flies in
+    setTimeout(() => {
+        ufo.style.opacity = 1;
+        ufo.style.top = "120px";
+    }, 300);
+
+    // Hovers briefly then blasts off to banner
+    setTimeout(() => {
+        ufo.style.transition = "all 1.4s ease-in";
+        ufo.style.top = "-500px";
+        ufo.style.left = "70%";
+        ufo.style.opacity = 0;
+    }, 2500);
+};
+</script>
+
+</body>
+</html>
